@@ -7,6 +7,8 @@ ROUTES = {
     "medical necessity": "Appeal drafter",
     "prior authorization": "Prior authorization checker",
     "eligibility": "Eligibility and benefits assistant",
+    "coding": "Coding validation agent",
+    "timely filing": "Appeal prioritizer",
 }
 
 

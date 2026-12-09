@@ -16,3 +16,7 @@ def test_triage_sends_an_unknown_reason_to_a_specialist():
 
 def test_drafter_quotes_the_request():
     assert "Claim 4471" in reply(drafter_graph, "Claim 4471, denied for medical necessity.")
+
+
+def test_triage_routes_a_coding_denial():
+    assert "Coding validation agent" in reply(graph, "Denied for a coding error.")
