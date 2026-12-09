@@ -11,4 +11,4 @@ builder.add_edge(START, "classify")
 builder.add_edge("classify", "route")
 builder.add_edge("route", END)
 
-graph = builder.compile()
+triage_graph = builder.compile()

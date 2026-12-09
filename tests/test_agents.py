@@ -1,5 +1,5 @@
 from agents.appeals.drafter import drafter_graph
-from agents.triage.graph import graph
+from agents.triage.graph import triage_graph as graph
 
 
 def reply(agent, text: str) -> str:
