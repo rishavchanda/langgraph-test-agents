@@ -26,3 +26,5 @@ def route_case(state: MessagesState) -> dict:
     reason = str(state["messages"][-1].content).removeprefix("reason: ")
     team = ROUTES.get(reason, "a billing specialist")
     return {"messages": [AIMessage(content=f"Denial reason: {reason}. Send this case to {team}.")]}
+
+# Reviewed for the simulation branch test
