@@ -1,6 +1,8 @@
 # LangGraph test agents
 
-Two small LangGraph agents for testing Code Repo agents in GGX. They follow fixed rules and need no API key.
+Two small LangGraph agents for testing Code Repo agents in GGX. The triage agent asks Gemini (`gemini-3.8-flash`, with the
+system prompt in `agents/triage/prompts.py`) for the reason of the denial and needs `GOOGLE_API_KEY`; in GGX the Google
+integration of Org Settings provides it. The appeal drafter follows fixed rules and needs no key.
 
 | Agent | File | Entrypoint |
 |---|---|---|
