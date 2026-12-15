@@ -24,3 +24,5 @@ Both are `StateGraph(MessagesState)` graphs: they take OpenAI-style `messages` a
 pip install -r requirements.txt
 python -m pytest tests
 ```
+
+Hill climbing: the triage agent also routes duplicate claims.

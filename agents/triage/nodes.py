@@ -9,6 +9,7 @@ ROUTES = {
     "eligibility": "Eligibility and benefits assistant",
     "coding": "Coding validation agent",
     "timely filing": "Appeal prioritizer",
+    "duplicate claim": "Claims correction agent",
 }
 
 
@@ -24,5 +25,5 @@ def classify(state: MessagesState) -> dict:
 
 def route_case(state: MessagesState) -> dict:
     reason = str(state["messages"][-1].content).removeprefix("reason: ")
-    team = ROUTES.get(reason, "a billing specialist")
+    team = ROUTES.get(reason, "the denials review team")
     return {"messages": [AIMessage(content=f"Denial reason: {reason}. Send this case to {team}.")]}
