@@ -34,3 +34,6 @@ def test_triage_routes_a_coding_denial():
     from agents.triage.graph import graph
 
     assert "Coding validation agent" in reply(graph, "Denied for a coding error.")
+
+def test():
+    return "some"
